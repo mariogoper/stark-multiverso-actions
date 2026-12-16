@@ -8,7 +8,7 @@ universos = {
     "Tierra-120703": ["Spider-Man", "Gwen Stacy"],
     "Tierra-Asgard": ["Thor", "Loki", "Valkiria"],
     "Tierra-Arácnida": ["Miles Morales", "Spider-Gwen"],
-    "Tierra-Mística": ["Doctor Strange", "Wong", "Bruja Escarlata", "Doctor Strange"]
+    "Tierra-Mística": ["Doctor Strange", "Wong", "Bruja Escarlata"]
 }
 
 def obtener_heroes(universo):
